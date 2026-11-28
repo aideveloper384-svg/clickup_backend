@@ -1,0 +1,23 @@
+
+<--- Last few GCs --->
+
+[21756:000001A599751000]    68453 ms: Scavenge 1087.2 (1120.4) -> 1085.1 (1125.7) MB, pooled: 0 MB, 8.63 / 0.00 ms  (average mu = 0.633, current mu = 0.939) allocation failure; 
+[21756:000001A599751000]    68478 ms: Scavenge 1093.3 (1126.1) -> 1091.0 (1134.6) MB, pooled: 0 MB, 9.10 / 0.00 ms  (average mu = 0.633, current mu = 0.939) allocation failure; 
+
+
+<--- JS stacktrace --->
+
+FATAL ERROR: NewSpace::EnsureCurrentCapacity Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 00007FF7E043BA4B node::SetCppgcReference+16011
+ 2: 00007FF7E03A53F8 SSL_get_quiet_shutdown+92008
+ 3: 00007FF7E0F32D81 v8::Isolate::ReportExternalAllocationLimitReached+65
+ 4: 00007FF7E0F1FB86 v8::Function::Experimental_IsNopFunction+2918
+ 5: 00007FF7E0D6B830 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+31552
+ 6: 00007FF7E0D48D70 v8::internal::ThreadIsolation::JitPageReference::Size+92448
+ 7: 00007FF7E0D723E8 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+59128
+ 8: 00007FF7E0D74961 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+68721
+ 9: 00007FF7E0D651A2 v8::internal::StrongRootAllocatorBase::StrongRootAllocatorBase+5298
+10: 00007FF7E0D60D95 v8::internal::ThreadIsolation::JitPageReference::Size+190789
+11: 00007FF7E06DA30D BIO_ssl_shutdown+189

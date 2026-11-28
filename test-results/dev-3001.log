@@ -1,0 +1,24 @@
+
+> clickup-clone@0.1.0 dev
+> next dev -p 3001
+
+   ▲ Next.js 15.0.3
+   - Local:        http://localhost:3001
+   - Environments: .env
+   - Experiments (use with caution):
+     · cpus
+     · webpackBuildWorker
+
+ ✓ Starting...
+ ✓ Ready in 1971ms
+ ✓ Compiled /middleware in 239ms (194 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /signup in 6s (1012 modules)
+ GET /login 200 in 3724ms
+ GET /signup 200 in 5100ms
+ ✓ Compiled /favicon.ico in 237ms (556 modules)
+ GET /favicon.ico 200 in 323ms
+ GET /login 200 in 244ms
+ GET /login 200 in 20ms
+ ○ Compiling /[id]/home ...
+[?25h
